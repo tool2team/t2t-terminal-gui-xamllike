@@ -5076,6 +5076,7 @@ public static class Mappings
             ["AdvancingFocus"] = new EventMapping("AdvancingFocus", "EventHandler<Terminal.Gui.ViewBase.AdvanceFocusEventArgs>"),
             ["BorderStyleChanged"] = new EventMapping("BorderStyleChanged", "EventHandler<EventArgs>"),
             ["CanFocusChanged"] = new EventMapping("CanFocusChanged", "EventHandler"),
+            ["CheckedChanged"] = new EventMapping("CheckedChanged", "EventHandler<Terminal.Gui.Views.CheckedChangedEventArgs<Terminal.Gui.Views.ITreeNode>>"),
             ["ClearedViewport"] = new EventMapping("ClearedViewport", "EventHandler<Terminal.Gui.ViewBase.DrawEventArgs>"),
             ["ClearingViewport"] = new EventMapping("ClearingViewport", "EventHandler<Terminal.Gui.ViewBase.DrawEventArgs>"),
             ["CommandNotBound"] = new EventMapping("CommandNotBound", "EventHandler<Terminal.Gui.Input.CommandEventArgs>"),
@@ -5144,6 +5145,7 @@ public static class Mappings
             ["AdvancingFocus"] = new EventMapping("AdvancingFocus", "EventHandler<Terminal.Gui.ViewBase.AdvanceFocusEventArgs>"),
             ["BorderStyleChanged"] = new EventMapping("BorderStyleChanged", "EventHandler<EventArgs>"),
             ["CanFocusChanged"] = new EventMapping("CanFocusChanged", "EventHandler"),
+            ["CheckedChanged"] = new EventMapping("CheckedChanged", "EventHandler<Terminal.Gui.Views.CheckedChangedEventArgs<T>>"),
             ["ClearedViewport"] = new EventMapping("ClearedViewport", "EventHandler<Terminal.Gui.ViewBase.DrawEventArgs>"),
             ["ClearingViewport"] = new EventMapping("ClearingViewport", "EventHandler<Terminal.Gui.ViewBase.DrawEventArgs>"),
             ["CommandNotBound"] = new EventMapping("CommandNotBound", "EventHandler<Terminal.Gui.Input.CommandEventArgs>"),
@@ -6286,6 +6288,7 @@ public static class Mappings
         {
             ["AllowLetterBasedNavigation"] = new PropertyMapping("AllowLetterBasedNavigation", "bool"),
             ["AspectGetter"] = new PropertyMapping("AspectGetter", "Terminal.Gui.Views.AspectGetterDelegate<Terminal.Gui.Views.ITreeNode>"),
+            ["CheckboxMode"] = new PropertyMapping("CheckboxMode", "bool"),
             ["ColorGetter"] = new PropertyMapping("ColorGetter", "System.Func<Terminal.Gui.Views.ITreeNode, Terminal.Gui.Drawing.Scheme>", true),
             ["Filter"] = new PropertyMapping("Filter", "Terminal.Gui.Views.ITreeViewFilter<Terminal.Gui.Views.ITreeNode>", true),
             ["MaxDepth"] = new PropertyMapping("MaxDepth", "int"),
@@ -6300,6 +6303,7 @@ public static class Mappings
         {
             ["AllowLetterBasedNavigation"] = new PropertyMapping("AllowLetterBasedNavigation", "bool"),
             ["AspectGetter"] = new PropertyMapping("AspectGetter", "Terminal.Gui.Views.AspectGetterDelegate<T>"),
+            ["CheckboxMode"] = new PropertyMapping("CheckboxMode", "bool"),
             ["ColorGetter"] = new PropertyMapping("ColorGetter", "System.Func<T, Terminal.Gui.Drawing.Scheme>", true),
             ["Filter"] = new PropertyMapping("Filter", "Terminal.Gui.Views.ITreeViewFilter<T>", true),
             ["MaxDepth"] = new PropertyMapping("MaxDepth", "int"),

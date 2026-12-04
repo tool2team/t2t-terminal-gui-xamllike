@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 From 2.1.0 on, the package version matches the Terminal.Gui version it targets (see "Versioning" in the README).
 
+## [2.4.3]
+
+Targets **Terminal.Gui 2.4.3**.
+
+### ✨ Added
+
+- `Mappings.cs` regenerated from Terminal.Gui 2.4.3. New members: `CheckedChanged` (event), `CheckboxMode` (property). No API removed.
+
 ## [2.4.2]
 
 Targets **Terminal.Gui 2.4.2**. No public API change in Terminal.Gui, mappings unchanged.
