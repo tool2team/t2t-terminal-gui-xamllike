@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 From 2.1.0 on, the package version matches the Terminal.Gui version it targets (see "Versioning" in the README).
 
+## [2.4.7]
+
+Targets **Terminal.Gui 2.4.7**.
+
+### ✨ Added
+
+- `Mappings.cs` regenerated from Terminal.Gui 2.4.7. New members: `UseRasterGraphics` (property). No API removed.
+
 ## [2.4.6]
 
 Targets **Terminal.Gui 2.4.6**. No public API change in Terminal.Gui, mappings unchanged.

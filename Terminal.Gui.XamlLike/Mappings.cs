@@ -5912,6 +5912,7 @@ public static class Mappings
             ["MaxSixelPaletteColors"] = new PropertyMapping("MaxSixelPaletteColors", "int"),
             ["SixelEncoder"] = new PropertyMapping("SixelEncoder", "Terminal.Gui.Drawing.SixelEncoder", true),
             ["UseBackgroundRendering"] = new PropertyMapping("UseBackgroundRendering", "bool"),
+            ["UseRasterGraphics"] = new PropertyMapping("UseRasterGraphics", "bool"),
             ["UseSixel"] = new PropertyMapping("UseSixel", "bool"),
             ["ZoomLevel"] = new PropertyMapping("ZoomLevel", "double"),
         },
