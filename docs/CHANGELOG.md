@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 
 From 2.1.0 on, the package version matches the Terminal.Gui version it targets (see "Versioning" in the README).
 
+## [2.2.0]
+
+Targets **Terminal.Gui 2.2.0**.
+
+### ✨ Added
+
+- `Mappings.cs` regenerated from Terminal.Gui 2.2.0: new views `Code` and `ImageView`. No API removed.
+
+### ⚠️ Deprecated (Terminal.Gui 2.2.0)
+
+- `TextView` is marked `[Obsolete]` by Terminal.Gui (superseded by gui-cs/Editor's `EditorView`): still supported, but it now raises warning CS0618.
+
 ## [2.1.0]
 
 Targets **Terminal.Gui 2.1.0** (previously 2.0.0-develop.5264).
