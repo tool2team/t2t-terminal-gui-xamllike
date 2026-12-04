@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 From 2.1.0 on, the package version matches the Terminal.Gui version it targets (see "Versioning" in the README).
 
+## [2.2.1]
+
+Targets **Terminal.Gui 2.2.1**.
+
+### ✨ Added
+
+- `Mappings.cs` regenerated from Terminal.Gui 2.2.1: new `Pasting` / `Pasted` events on all views. No API removed.
+
 ## [2.2.0]
 
 Targets **Terminal.Gui 2.2.0**.
