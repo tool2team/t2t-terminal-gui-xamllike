@@ -13,7 +13,7 @@
              Y="3"
              Width="Dim.Fill(2)"
              Height="Dim.Fill(2)"
-             CellActivated="OnCellActivated" />
+             ValueChanged="OnSelectionChanged" />
 
   <Label x:Name="StatusLabel"
          Text="Click on a cell to view details"

@@ -50,10 +50,16 @@ Or add it directly to your `.csproj`:
 
 ```xml
 <ItemGroup>
-  <PackageReference Include="T2t.Terminal.Gui.XamlLike" Version="1.0.0" />
-  <PackageReference Include="Terminal.Gui" Version="2.0.0" />
+  <PackageReference Include="T2t.Terminal.Gui.XamlLike" Version="2.1.0" />
+  <PackageReference Include="Terminal.Gui" Version="2.1.0" />
 </ItemGroup>
 ```
+
+### Versioning
+
+The package version matches the Terminal.Gui version it targets: use `T2t.Terminal.Gui.XamlLike` **2.4.x** with Terminal.Gui **2.4.x**.
+Fixes of the generator for the same Terminal.Gui version add a 4th number (`2.4.0.1`, `2.4.0.2`, …): always take the highest one for your Terminal.Gui version.
+Versions `1.x` predate this rule.
 
 ### Requirements
 

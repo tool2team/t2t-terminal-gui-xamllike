@@ -1,4 +1,5 @@
 using System.Data;
+using Terminal.Gui.App;
 using Terminal.Gui.ViewBase;
 using Terminal.Gui.Views;
 
@@ -31,11 +32,16 @@ public partial class TableViewDemo : View
         EmployeeTable.Table = new DataTableSource(dataTable);
     }
 
-    private void OnCellActivated(object? sender, CellActivatedEventArgs e)
+    private void OnSelectionChanged(object? sender, ValueChangedEventArgs<TableSelection?> e)
     {
+        if (e.NewValue is null)
+        {
+            return;
+        }
+
         DataTableSource table = (DataTableSource)EmployeeTable.Table!;
-        var row = e.Row;
-        var col = e.Col;
+        var row = e.NewValue.SelectedCell.Y;
+        var col = e.NewValue.SelectedCell.X;
         
         if (row >= 0 && row < table.Rows && col >= 0 && col < table.Columns)
         {

@@ -1,3 +1,4 @@
+using Terminal.Gui.Input;
 using Terminal.Gui.ViewBase;
 using Terminal.Gui.Views;
 
@@ -10,27 +11,27 @@ public partial class TreeViewDemo : View
         InitializeComponent();
 
         // Create sample tree structure
-        TreeNode root = new TreeNode("Root Folder");
+        TreeNode root = new TreeNode { Text = "Root Folder" };
 
-        TreeNode documentsNode = new TreeNode("Documents");
-        documentsNode.Children.Add(new TreeNode("report.pdf"));
-        documentsNode.Children.Add(new TreeNode("presentation.pptx"));
-        documentsNode.Children.Add(new TreeNode("notes.txt"));
+        TreeNode documentsNode = new TreeNode { Text = "Documents" };
+        documentsNode.Children.Add(new TreeNode { Text = "report.pdf" });
+        documentsNode.Children.Add(new TreeNode { Text = "presentation.pptx" });
+        documentsNode.Children.Add(new TreeNode { Text = "notes.txt" });
 
-        TreeNode projectsNode = new TreeNode("Projects");
-        TreeNode project1 = new TreeNode("Project A");
-        project1.Children.Add(new TreeNode("source.cs"));
-        project1.Children.Add(new TreeNode("README.md"));
+        TreeNode projectsNode = new TreeNode { Text = "Projects" };
+        TreeNode project1 = new TreeNode { Text = "Project A" };
+        project1.Children.Add(new TreeNode { Text = "source.cs" });
+        project1.Children.Add(new TreeNode { Text = "README.md" });
         projectsNode.Children.Add(project1);
 
-        TreeNode project2 = new TreeNode("Project B");
-        project2.Children.Add(new TreeNode("main.cpp"));
-        project2.Children.Add(new TreeNode("CMakeLists.txt"));
+        TreeNode project2 = new TreeNode { Text = "Project B" };
+        project2.Children.Add(new TreeNode { Text = "main.cpp" });
+        project2.Children.Add(new TreeNode { Text = "CMakeLists.txt" });
         projectsNode.Children.Add(project2);
 
-        TreeNode downloadsNode = new TreeNode("Downloads");
-        downloadsNode.Children.Add(new TreeNode("file1.zip"));
-        downloadsNode.Children.Add(new TreeNode("file2.iso"));
+        TreeNode downloadsNode = new TreeNode { Text = "Downloads" };
+        downloadsNode.Children.Add(new TreeNode { Text = "file1.zip" });
+        downloadsNode.Children.Add(new TreeNode { Text = "file2.iso" });
         
         root.Children.Add(documentsNode);
         root.Children.Add(projectsNode);
@@ -43,16 +44,16 @@ public partial class TreeViewDemo : View
 
     private void OnSelectionChanged(object? sender, EventArgs e)
     {
-        ITreeNode selected = FileTree.SelectedObject;
+        ITreeNode? selected = FileTree.SelectedObject;
         if (selected is TreeNode node)
         {
             StatusLabel.Text = $"Selected: {node.Text}";
         }
     }
 
-    private void OnObjectActivated(object? sender, ObjectActivatedEventArgs<ITreeNode> e)
+    private void OnAccepted(object? sender, CommandEventArgs e)
     {
-        ITreeNode selected = FileTree.SelectedObject;
+        ITreeNode? selected = FileTree.SelectedObject;
         if (selected is TreeNode node)
         {
             StatusLabel.Text = $"Activated: {node.Text}";

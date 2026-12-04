@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file.
 
+From 2.1.0 on, the package version matches the Terminal.Gui version it targets (see "Versioning" in the README).
+
+## [2.1.0]
+
+Targets **Terminal.Gui 2.1.0** (previously 2.0.0-develop.5264).
+
+### 🔧 Changed
+
+- Version scheme: package version = Terminal.Gui version, 4th number for fixes (`2.1.0.1`). Set in `Directory.Build.props` (`TerminalGuiVersion`).
+- `Mappings.cs` regenerated from Terminal.Gui 2.1.0: new views (`LinearSelector`, `LinearMultiSelector`, `Markdown`, `MarkdownCodeBlock`, `MarkdownTable`…).
+
+### ⚠️ Breaking (Terminal.Gui 2.1.0 API changes)
+
+- `TableView`: `CellActivated`, `CellToggled`, `SelectedCellChanged`, `CellActivationKey`, `SelectedRow`, `SelectedColumn` removed. Use `ValueChanged` (`TableSelection.SelectedCell`) or `Accepted`.
+- `TreeView`: `ObjectActivated`, `ObjectActivationKey`, `ObjectActivationButton` removed. Use `Accepted`.
+- `TreeNode`: no more `TreeNode(string)` constructor; use `new TreeNode { Text = "…" }`.
+
 ## [Unreleased] - 2024-12-XX
 
 ### ✨ Added

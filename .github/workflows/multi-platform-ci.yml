@@ -2,12 +2,12 @@ name: Multi-Platform CI
 
 on:
   push:
-    branches: [ main, develop ]
+    branches: [ main, develop, 'release/**' ]
     paths-ignore:
       - '**.md'
       - 'docs/**'
   pull_request:
-    branches: [ main, develop ]
+    branches: [ main, develop, 'release/**' ]
     paths-ignore:
       - '**.md'
       - 'docs/**'

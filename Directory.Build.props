@@ -1,0 +1,24 @@
+<Project>
+
+  <!--
+    Single source of truth for the targeted Terminal.Gui version.
+
+    Versioning rule: the T2t.Terminal.Gui.XamlLike package version equals the
+    Terminal.Gui version it targets. Fixes of our own on the same Terminal.Gui
+    version use a 4th segment:
+      2.4.0    -> first release for Terminal.Gui 2.4.0
+      2.4.0.1  -> our first fix, still for Terminal.Gui 2.4.0
+
+    Each Terminal.Gui minor version lives on its own branch (release/2.1, release/2.2, ...),
+    main tracks the latest one. Release tags (v2.4.0, v2.4.0.1) must start with
+    TerminalGuiVersion: the release workflow checks it.
+  -->
+  <PropertyGroup>
+    <TerminalGuiVersion>2.1.0</TerminalGuiVersion>
+
+    <!-- Local builds produce e.g. 2.1.0-local; the release workflow overrides Version from the tag. -->
+    <VersionPrefix>$(TerminalGuiVersion)</VersionPrefix>
+    <VersionSuffix>local</VersionSuffix>
+  </PropertyGroup>
+
+</Project>

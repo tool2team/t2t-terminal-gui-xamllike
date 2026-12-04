@@ -1049,11 +1049,6 @@
           <xs:documentation>Data table source or binding</xs:documentation>
         </xs:annotation>
       </xs:attribute>
-      <xs:attribute name="SelectedRow" type="xs:string">
-        <xs:annotation>
-          <xs:documentation>Selected row index or binding</xs:documentation>
-        </xs:annotation>
-      </xs:attribute>
     </xs:complexType>
   </xs:element>
 

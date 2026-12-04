@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Version to release (e.g., 1.0.0)'
+        description: 'Version to release: the Terminal.Gui version, plus .N for a fix (e.g., 2.1.0 or 2.1.0.1)'
         required: true
         type: string
 
@@ -38,7 +38,18 @@ jobs:
         
     - name: Display version
       run: echo "Building version ${{ steps.get_version.outputs.VERSION }}"
-      
+
+    - name: Check version matches Terminal.Gui version
+      run: |
+        VERSION="${{ steps.get_version.outputs.VERSION }}"
+        TG_VERSION=$(dotnet msbuild Terminal.Gui.XamlLike/Terminal.Gui.XamlLike.csproj -getProperty:TerminalGuiVersion)
+        echo "Terminal.Gui version: $TG_VERSION"
+        # Allowed: X.Y.Z or X.Y.Z.N (our own fix), optionally with a prerelease suffix (-beta1)
+        if ! [[ "$VERSION" =~ ^${TG_VERSION//./\\.}(\.[0-9]+)?(-[0-9A-Za-z.-]+)?$ ]]; then
+          echo "::error::Version '$VERSION' does not match Terminal.Gui version '$TG_VERSION' (expected $TG_VERSION or $TG_VERSION.N). Update TerminalGuiVersion in Directory.Build.props or fix the tag."
+          exit 1
+        fi
+
     - name: Restore dependencies
       run: dotnet restore
       
