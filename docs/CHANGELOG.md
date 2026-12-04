@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 From 2.1.0 on, the package version matches the Terminal.Gui version it targets (see "Versioning" in the README).
 
+## [2.2.2]
+
+Targets **Terminal.Gui 2.2.2**. No public API change in Terminal.Gui, mappings unchanged.
+
 ## [2.2.1]
 
 Targets **Terminal.Gui 2.2.1**.
