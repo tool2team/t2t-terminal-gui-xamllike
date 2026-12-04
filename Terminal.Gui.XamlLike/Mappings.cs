@@ -5907,9 +5907,13 @@ public static class Mappings
         },
         ["ImageView"] = new Dictionary<string, PropertyMapping>
         {
+            ["AllowSixelUpscaling"] = new PropertyMapping("AllowSixelUpscaling", "bool"),
             ["Image"] = new PropertyMapping("Image", "Terminal.Gui.Drawing.Color[]", true),
+            ["MaxSixelPaletteColors"] = new PropertyMapping("MaxSixelPaletteColors", "int"),
             ["SixelEncoder"] = new PropertyMapping("SixelEncoder", "Terminal.Gui.Drawing.SixelEncoder", true),
+            ["UseBackgroundRendering"] = new PropertyMapping("UseBackgroundRendering", "bool"),
             ["UseSixel"] = new PropertyMapping("UseSixel", "bool"),
+            ["ZoomLevel"] = new PropertyMapping("ZoomLevel", "double"),
         },
         ["Line"] = new Dictionary<string, PropertyMapping>
         {
