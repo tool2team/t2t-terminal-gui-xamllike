@@ -14,7 +14,7 @@
     TerminalGuiVersion: the release workflow checks it.
   -->
   <PropertyGroup>
-    <TerminalGuiVersion>2.4.0</TerminalGuiVersion>
+    <TerminalGuiVersion>2.4.1</TerminalGuiVersion>
 
     <!-- Local builds produce e.g. 2.1.0-local; the release workflow overrides Version from the tag. -->
     <VersionPrefix>$(TerminalGuiVersion)</VersionPrefix>
