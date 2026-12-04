@@ -1674,6 +1674,7 @@ public static class Mappings
             ["VisibleChanging"] = new EventMapping("VisibleChanging", "EventHandler<Terminal.Gui.App.CancelEventArgs<bool>>"),
             ["WidthChanged"] = new EventMapping("WidthChanged", "EventHandler<Terminal.Gui.App.ValueChangedEventArgs<Terminal.Gui.ViewBase.Dim>>"),
             ["WidthChanging"] = new EventMapping("WidthChanging", "EventHandler<Terminal.Gui.App.ValueChangingEventArgs<Terminal.Gui.ViewBase.Dim>>"),
+            ["ZoomLevelChanged"] = new EventMapping("ZoomLevelChanged", "EventHandler"),
         },
         ["Label"] = new Dictionary<string, EventMapping>
         {
