@@ -5772,7 +5772,7 @@ public static class Mappings
             ["AllowEmpty"] = new PropertyMapping("AllowEmpty", "bool"),
             ["App"] = new PropertyMapping("App", "Terminal.Gui.App.IApplication"),
             ["Arrangement"] = new PropertyMapping("Arrangement", "Terminal.Gui.ViewBase.ViewArrangement"),
-            ["AssignHotKeys"] = new PropertyMapping("AssignHotKeys", "bool"),
+            ["AssignHotKeys"] = new PropertyMapping("AssignHotKeys", "bool?"),
             ["BorderStyle"] = new PropertyMapping("BorderStyle", "Terminal.Gui.Drawing.LineStyle?"),
             ["ButtonAlignment"] = new PropertyMapping("ButtonAlignment", "Terminal.Gui.ViewBase.Alignment"),
             ["ButtonAlignmentModes"] = new PropertyMapping("ButtonAlignmentModes", "Terminal.Gui.ViewBase.AlignmentModes"),

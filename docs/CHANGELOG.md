@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 From 2.1.0 on, the package version matches the Terminal.Gui version it targets (see "Versioning" in the README).
 
+## [2.6.0]
+
+Targets **Terminal.Gui 2.6.0**.
+
+### 🔧 Changed
+
+- `Mappings.cs` regenerated from Terminal.Gui 2.6.0: `AssignHotKeys` is now `bool?` (was `bool`). XAML values are unchanged (`AssignHotKeys="True"`). No API added or removed.
+
 ## [2.5.0]
 
 Targets **Terminal.Gui 2.5.0**.
