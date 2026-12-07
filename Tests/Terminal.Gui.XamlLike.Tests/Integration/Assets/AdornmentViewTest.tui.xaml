@@ -2,9 +2,8 @@
        xmlns="http://schemas.gui-cs.github.io/tui/2026/xaml"
        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     x:Name="TestAdornmentView"
-    Diagnostics="ViewDiagnosticFlags.DrawIndicator"
-    Thickness="Thickness.Empty">
+    Diagnostics="ViewDiagnosticFlags.DrawIndicator">
   
-  <!-- Adornment with properties: Diagnostics, Parent, Thickness -->
+  <!-- Adornment with properties: Diagnostics, Parent -->
   
 </AdornmentView>

@@ -6,10 +6,9 @@
     Y="2"
     Width="30"
     Height="5"
-    Action="DoIt"
     BindKeyToApplication="True"
     HelpText="Sample">
   
-  <!-- Shortcut with properties: Action, BindKeyToApplication, Command, CommandView, HelpText -->
+  <!-- Shortcut with properties: BindKeyToApplication, Command, CommandView, HelpText -->
   
 </Shortcut>

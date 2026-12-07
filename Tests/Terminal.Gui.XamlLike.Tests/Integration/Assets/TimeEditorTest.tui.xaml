@@ -5,12 +5,8 @@
     X="5"
     Y="2"
     Width="30"
-    Height="5"
-    InsertionPoint="2"
-    IsShortFormat="False"
-    Secret="False"
-    SelectedStart="0">
+    Height="5">
   
-  <!-- TimeEditor with properties: Autocomplete, InsertionPoint, IsShortFormat, Secret, SelectedStart -->
+  <!-- TimeEditor with properties: Autocomplete -->
   
 </TimeEditor>

@@ -5,12 +5,8 @@
     X="5"
     Y="2"
     Width="30"
-    Height="5"
-    AllowLetterBasedNavigation="False"
-    ColorGetter="Color.Blue"
-    MaxDepth="3"
-    MultiSelect="True">
+    Height="5">
   
-  <!-- TreeView with properties: AllowLetterBasedNavigation, AspectGetter, ColorGetter, MaxDepth, MultiSelect -->
+  <!-- TreeView with properties: -->
   
 </TreeView>

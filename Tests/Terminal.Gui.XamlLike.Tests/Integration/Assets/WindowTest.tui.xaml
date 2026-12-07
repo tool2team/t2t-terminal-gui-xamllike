@@ -1,9 +1,8 @@
 ﻿<Window x:Class="Terminal.Gui.XamlLike.Tests.Integration.Xaml.WindowTest"
        xmlns="http://schemas.gui-cs.github.io/tui/2026/xaml"
        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    x:Name="TestWindow"
-    Result="Sample">
+    x:Name="TestWindow">
   
-  <!-- Window with properties: Result -->
+  <!-- Window with properties: -->
   
 </Window>

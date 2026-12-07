@@ -74,5 +74,7 @@ public partial class MenuBarDemo
     {
         if (App is not null) MessageBox.Query(App, "About", "Terminal.Gui XamlLike Demo Application\nVersion 1.0.0", "OK");
         StatusLabel.Text = "Help -> About selected";
-    }
+        ContentArea.App = null;
+
+	}
 }

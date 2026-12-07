@@ -7,11 +7,8 @@
     Width="30"
     Height="5"
     BidirectionalMarquee="False"
-    Fraction="0.5f"
+    Fraction="0.5"
     ProgressBarFormat="ProgressBarFormat.Simple"
     ProgressBarStyle="ProgressBarStyle.Continuous"
-    SegmentCharacter="¼">
-  
-  <!-- ProgressBar with properties: BidirectionalMarquee, Fraction, ProgressBarFormat, ProgressBarStyle, SegmentCharacter -->
-  
-</ProgressBar>
+    SegmentCharacter="¼" />
+<!-- ProgressBar with properties: BidirectionalMarquee, Fraction, ProgressBarFormat, ProgressBarStyle, SegmentCharacter -->

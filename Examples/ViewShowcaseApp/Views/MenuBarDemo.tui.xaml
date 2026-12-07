@@ -10,50 +10,50 @@
            Width="Dim.Fill()"
            Height="1">
 
-    <MenuBarItem Title="_File"
+    <MenuBarItem Text="_File"
                  HotKey="Key.F.WithAlt">
-      <MenuItem Title="New"
-                Key="Key.N.WithCtrl"
+      <MenuItem Text="New"
+                HotKey="Key.N.WithCtrl"
                 Accepting="OnNew" />
-      <MenuItem Title="Open"
-                Key="Key.O.WithCtrl"
+      <MenuItem Text="Open"
+                HotKey="Key.O.WithCtrl"
                 Accepting="OnOpen" />
-      <MenuItem Title="Save"
-                Key="Key.S.WithCtrl"
+      <MenuItem Text="Save"
+                HotKey="Key.S.WithCtrl"
                 Accepting="OnSave" />
-      <MenuItem Title="Save As..."
-                Key="Key.S.WithCtrl.WithShift"
+      <MenuItem Text="Save As..."
+                HotKey="Key.S.WithCtrl.WithShift"
                 Accepting="OnSaveAs" />
-      <MenuItem Title="Exit"
-                Key="Key.Q.WithCtrl"
+      <MenuItem Text="Exit"
+                HotKey="Key.Q.WithCtrl"
                 Accepting="OnExit" />
     </MenuBarItem>
 
-    <MenuBarItem Title="_Edit"
+    <MenuBarItem Text="_Edit"
                  HotKey="Key.E.WithAlt">
-      <MenuItem Title="Undo"
-                Key="Key.Z.WithCtrl"
+      <MenuItem Text="Undo"
+                HotKey="Key.Z.WithCtrl"
                 Accepting="OnUndo" />
-      <MenuItem Title="Redo"
-                Key="Key.Y.WithCtrl"
+      <MenuItem Text="Redo"
+                HotKey="Key.Y.WithCtrl"
                 Accepting="OnRedo" />
-      <MenuItem Title="Cut"
-                Key="Key.X.WithCtrl"
+      <MenuItem Text="Cut"
+                HotKey="Key.X.WithCtrl"
                 Accepting="OnCut" />
-      <MenuItem Title="Copy"
-                Key="Key.C.WithCtrl"
+      <MenuItem Text="Copy"
+                HotKey="Key.C.WithCtrl"
                 Accepting="OnCopy" />
-      <MenuItem Title="Paste"
-                Key="Key.V.WithCtrl"
+      <MenuItem Text="Paste"
+                HotKey="Key.V.WithCtrl"
                 Accepting="OnPaste" />
     </MenuBarItem>
 
-    <MenuBarItem Title="_Help"
+    <MenuBarItem Text="_Help"
                  HotKey="Key.H.WithAlt">
-      <MenuItem Title="Documentation"
-                Key="Key.F1"
+      <MenuItem Text="Documentation"
+                HotKey="Key.F1"
                 Accepting="OnDocumentation" />
-      <MenuItem Title="About"
+      <MenuItem Text="About"
                 Accepting="OnAbout" />
     </MenuBarItem>
 
