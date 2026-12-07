@@ -20,8 +20,6 @@ namespace Terminal.Gui.XamlLike.Tests.Integration.Views
             TestMenuItem.Y = 2;
             TestMenuItem.Width = 30;
             TestMenuItem.Height = 5;
-            TestMenuItem.BindKeyToApplication = true;
-            TestMenuItem.HelpText = "Sample";
         }
     }
 }

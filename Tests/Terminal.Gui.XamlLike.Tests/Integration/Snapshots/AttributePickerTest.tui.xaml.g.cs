@@ -20,8 +20,6 @@ namespace Terminal.Gui.XamlLike.Tests.Integration.Xaml
             TestAttributePicker.Y = 2;
             TestAttributePicker.Width = 30;
             TestAttributePicker.Height = 5;
-            TestAttributePicker.SampleText = "Sample";
-            TestAttributePicker.Value = Terminal.Gui.Drawing.Attribute.Default;
         }
     }
 }

@@ -21,6 +21,7 @@ namespace Terminal.Gui.XamlLike.Tests.Integration.Xaml
             TestProgressBar.Width = 30;
             TestProgressBar.Height = 5;
             TestProgressBar.BidirectionalMarquee = false;
+            TestProgressBar.Fraction = 0.5f;
             TestProgressBar.ProgressBarFormat = Terminal.Gui.Views.ProgressBarFormat.Simple;
             TestProgressBar.ProgressBarStyle = Terminal.Gui.Views.ProgressBarStyle.Continuous;
             TestProgressBar.SegmentCharacter = new System.Text.Rune('¼');
