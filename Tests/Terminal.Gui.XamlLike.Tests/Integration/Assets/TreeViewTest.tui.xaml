@@ -5,8 +5,11 @@
     X="5"
     Y="2"
     Width="30"
-    Height="5">
+    Height="5"
+    AllowLetterBasedNavigation="False"
+    MaxDepth="3"
+    MultiSelect="True">
   
-  <!-- TreeView with properties: -->
+  <!-- TreeView with properties: AllowLetterBasedNavigation, AspectGetter, MaxDepth, MultiSelect -->
   
 </TreeView>

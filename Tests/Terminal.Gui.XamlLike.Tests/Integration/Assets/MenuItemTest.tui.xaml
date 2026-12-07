@@ -5,5 +5,10 @@
     X="5"
     Y="2"
     Width="30"
-    Height="5" />
-<!-- MenuItem with properties: Command, CommandView -->
+    Height="5"
+    BindKeyToApplication="True"
+    HelpText="Sample">
+  
+  <!-- MenuItem with properties: BindKeyToApplication, Command, CommandView, HelpText -->
+  
+</MenuItem>
